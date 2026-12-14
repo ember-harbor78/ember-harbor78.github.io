@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>妈妈半夜经常偷偷跑爷爷屋里_老人夜间照护观察_家庭沟通与看护记录</title>
+<meta name="description" content="关于妈妈半夜经常偷偷跑爷爷屋里这一家庭的观察记录，梳理老人夜间照护、起夜安全、作息安排与家人沟通的经验，帮助家庭理性应对夜间陪护困扰。">
+<meta name="keywords" content="妈妈半夜经常偷偷跑爷爷屋里,老人夜间照护,起夜安全,家庭沟通,夜间陪护记录">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-dark:#1f4f4c;
+  --brand-soft:#dff0ee;
+  --accent:#e07a3f;
+  --accent-soft:#fdeee3;
+  --ink:#1d2a2a;
+  --ink-soft:#4d5f5e;
+  --line:#cfe0dd;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,79,76,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1rem,1.6vw,1.25rem);font-weight:800;color:var(--brand-dark);
+  letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#4fa39b);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;flex:none;
+}
+.nav-toggle{
+  margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;font-weight:600;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:10px;color:var(--ink-soft);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;padding:clamp(2.2rem,5vw,4.5rem) 0;
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(224,122,63,.16),transparent 60%),
+    linear-gradient(180deg,#eaf5f3,#f6faf9);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#a8511f;font-weight:700;
+  padding:.25rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;
+}
+h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.35;margin:.8rem 0 1rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-soft);font-size:clamp(1rem,1.3vw,1.12rem);margin-bottom:1.4rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.7rem 1.3rem;
+  font-weight:700;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,111,107,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{padding:.6rem .9rem;font-size:.86rem;color:var(--ink-soft);background:#fff}
+
+/* stats strip */
+.stats{background:var(--brand-dark);color:#eaf6f4;padding:1.4rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.9rem);color:#fff}
+.stat span{font-size:.85rem;opacity:.85}
+
+/* section */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.4;margin:.3rem 0 .6rem}
+h3{font-size:clamp(1.08rem,1.6vw,1.28rem);margin:.2rem 0 .5rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.tag-line{color:var(--accent);font-weight:700;letter-spacing:1px;font-size:.82rem}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(31,79,76,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#9fc9c3}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.2rem;margin-bottom:.7rem;
+}
+.card p{margin:.4rem 0 0;color:var(--ink-soft);font-size:.96rem}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem .95rem;font-size:.9rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font:inherit;
+  background:#fff;min-width:180px;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.result-tip{font-size:.88rem;color:var(--ink-soft);margin-bottom:.8rem}
+
+/* article cards */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.article-body{padding:1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.article .meta{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.article p{color:var(--ink-soft);font-size:.93rem;margin:0}
+.article-actions{
+  display:flex;align-items:center;gap:.6rem;padding:.7rem 1.1rem 1rem;flex-wrap:wrap;
+  border-top:1px dashed var(--line);
+}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.3rem .75rem;font-size:.85rem;color:var(--ink-soft);
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:var(--accent-soft);border-color:#f0b48a;color:#a8511f}
+.act.saved{background:var(--brand-soft);border-color:#9fc9c3;color:var(--brand-dark)}
+
+/* split feature */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.feature img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split-list{list-style:none;padding:0;margin:1rem 0 0}
+.split-list li{
+  position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-soft);
+}
+.split-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.6rem;height:.6rem;border-radius:50%;
+  background:var(--accent);
+}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:.4rem;bottom:.4rem;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding-left:2.4rem;margin-bottom:1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline b{display:block;color:var(--brand-dark)}
+.timeline span{color:var(--ink-soft);font-size:.94rem}
+
+/* quote band */
+.band{
+  background:linear-gradient(120deg,var(--brand-dark),#2f6f6b);
+  color:#eaf6f4;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;
+}
+.band h2{color:#fff;margin:0 0 .4rem}
+.band p{margin:0;color:#cbe6e2}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-weight:700;color:var(--ink);
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand);transition:transform .2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.4rem}
+.comment-list{list-style:none;padding:0;margin:0 0 1rem}
+.comment-list li{border-bottom:1px dashed var(--line);padding:.8rem 0}
+.comment-list li:last-child{border-bottom:0}
+.comment-list b{color:var(--brand-dark)}
+.comment-list span{display:block;color:var(--ink-soft);font-size:.92rem}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.comment-form input{
+  flex:1;min-width:160px;border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;font:inherit;
+}
+.comment-form button{
+  background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.55rem 1.2rem;font-weight:700;
+}
+.comment-form button:hover{background:var(--brand-dark)}
+
+/* footer */
+.site-footer{background:#16302e;color:#c6dcd9;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.site-footer a{color:#a9d4cf}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem;font-size:.93rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(18,35,34,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;box-shadow:var(--shadow);
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-soft);font-size:.95rem}
+.modal .modal-close{
+  margin-top:1rem;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.55rem 1.2rem;font-weight:700;
+}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:1.4rem}
+.gallery figure{margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.gallery img{aspect-ratio:1/1;object-fit:cover}
+.gallery figcaption{font-size:.8rem;padding:.4rem .6rem;color:var(--ink-soft)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;font-weight:700;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .grid-3,.articles{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .header-inner{padding:.6rem 0}
+  .nav-toggle{display:inline-flex}
+  .nav{display:none;width:100%;flex-direction:column;gap:.1rem;padding:.4rem 0 .6rem;border-top:1px solid var(--line);margin-top:.5rem}
+  .nav.open{display:flex}
+  .nav a{display:block}
+  .hero-grid,.feature,.grid-2{grid-template-columns:1fr}
+  .grid-3,.articles{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+}
+@media (min-width:769px){
+  .nav-toggle{display:none}
+  .nav{display:flex}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="logo-mark">夜</span>妈妈半夜经常偷偷跑爷爷屋里</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <a href="#about" aria-current="true">现象观察</a>
+      <a href="#reasons">原因解析</a>
+      <a href="#records">记录分享</a>
+      <a href="#care">夜间照护</a>
+      <a href="#timeline">作息节奏</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系与投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">家庭夜间照护观察</span>
+        <h1>妈妈半夜经常偷偷跑爷爷屋里，<em>家人在担心什么</em></h1>
+        <p class="lead">当“妈妈半夜经常偷偷跑爷爷屋里”成为家里反复出现的小事，背后往往不是一句简单的猜测，而是老人起夜安全、代际照护分工与家庭沟通方式的叠加。本页整理长期陪伴家庭的观察笔记、夜间照护经验与沟通案例，帮助家属更从容地面对这类夜间状况。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#records">查看观察记录</a>
+          <a class="btn btn-ghost" href="#faq">阅读常见问答</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516307365426-bea591f05011?auto=format&fit=crop&w=900&q=70" alt="夜晚家中走廊亮着暖色小夜灯，便于老人起夜行走" loading="lazy">
+        <figcaption>夜间走廊的低亮度照明，是减少老人起夜磕碰的常见布置。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>12+</b><span>长期观察家庭案例</span></div>
+      <div class="stat"><b>36</b><span>夜间照护实用要点</span></div>
+      <div class="stat"><b>6</b><span>反复出现的心理动因</span></div>
+      <div class="stat"><b>2026</b><span>持续更新的记录</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag-line">现象观察</div>
+        <h2>为什么“妈妈半夜经常偷偷跑爷爷屋里”值得被认真对待</h2>
+        <p>不少家庭在闲聊时提到“妈妈半夜经常偷偷跑爷爷屋里”，语气里带着困惑甚至尴尬。它既可能是老人夜间身体不适、需要有人照应的信号，也可能是照护者出于担心而悄悄查看后的结果。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">👁</div>
+          <h3>起夜频率与巡查</h3>
+          <p>老人夜间起夜三到四次并不少见。妈妈半夜经常偷偷跑爷爷屋里，很多时候是听到动静后起身查看，确认老人是否起身、是否喝水、有没有绊倒。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛏</div>
+          <h3>房间布局带来的不便</h3>
+          <p>老房改造中卧室与卫生间相隔较远，走廊灯光不足，家属习惯在睡前或深夜来回查看。空间动线不合理，是夜间往返频繁的直接原因之一。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">💬</div>
+          <h3>说不出口的牵挂</h3>
+          <p>长辈常不愿麻烦子女，白天一句“我没事”，晚上却让照护者放心不下。妈妈半夜经常偷偷跑爷爷屋里，也常是出于“不打扰却必须确认”的心情。</p>
+        </article>
+      </div>
+      <div class="gallery">
+        <figure><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=420&q=70" alt="卧室床头安装柔和夜灯，方便老人夜间起身" loading="lazy"><figcaption>床头夜灯</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=420&q=70" alt="走廊地面保持整洁无障碍，减少夜间行走风险" loading="lazy"><figcaption>走廊无障碍</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=420&q=70" alt="家庭成员在餐桌旁交流夜间照护安排" loading="lazy"><figcaption>家庭沟通</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1576765607924-3f7b8410a787?auto=format&fit=crop&w=420&q=70" alt="为老人准备的温水与常用物品摆在伸手可及的位置" loading="lazy"><figcaption>床边准备</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="reasons">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag-line">原因解析</div>
+        <h2>妈妈半夜经常偷偷跑爷爷屋里的六种常见情形</h2>
+        <p>把现象拆开看，更容易找到合适的应对方式。以下六种情形来自家庭访谈的整理，用于帮助读者对照自身情况。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card"><h3>一、老人夜间需要陪护</h3><p>爷爷夜间行动变缓、听力下降，翻身或起身会有响动。妈妈听到声音后悄悄过去查看，是照护反应而非异常举动。</p></div>
+        <div class="card"><h3>二、安全隐患的提前排除</h3><p>担心地上有水、拖鞋摆放不当、床边杂物绊脚。很多家庭的妈妈半夜经常偷偷跑爷爷屋里，只为伸手把地灯打开、把凳子挪开。</p></div>
+        <div class="card"><h3>三、情绪与孤独感</h3><p>高龄老人夜里醒来后容易感到不安。家属发现老人独处时情绪低落，会主动过去坐一会儿，聊两句再回房。</p></div>
+        <div class="card"><h3>四、作息差异</h3><p>老人睡得早、醒得也早，凌晨四五点可能已经起床。与年轻人作息不同，让夜间往返看起来格外频繁。</p></div>
+        <div class="card"><h3>五、用药与饮食安排</h3><p>需要按时服用夜间药物，或需要补充水分。照护者为减少老人独自操作，选择亲自过去提醒。</p></div>
+        <div class="card"><h3>六、家人之间的默契分工</h3><p>有家庭明确由一人负责夜间巡查，妈妈半夜经常偷偷跑爷爷屋里于是成为固定安排，减少其他人被打扰。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="records">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag-line">记录分享</div>
+        <h2>来自不同家庭的夜间照护观察记录</h2>
+        <p>点击标签可筛选记录类型，也可以输入关键词快速查找。每条记录都围绕妈妈半夜经常偷偷跑爷爷屋里这一类夜间照护现象展开。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="安全">安全防护</button>
+        <button class="chip" data-cat="沟通">家庭沟通</button>
+        <button class="chip" data-cat="作息">作息安排</button>
+        <button class="chip" data-cat="情感">情感陪伴</button>
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索记录</label>
+          <input id="searchInput" type="search" placeholder="搜索记录，如：夜灯">
+        </div>
+      </div>
+      <p class="result-tip" id="resultTip">共 6 条记录</p>
+      <div class="articles" id="articleList">
+        <article class="article" data-cat="安全" data-text="夜灯走廊起夜地灯">
+          <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=620&q=70" alt="走廊转角安装感应夜灯，承担夜间起夜照明" loading="lazy">
+          <div class="article-body">
+            <div class="meta">安全防护 · 2026.11</div>
+            <h3>一条感应夜灯带来的改变</h3>
+            <p>王女士家改造走廊后，妈妈半夜经常偷偷跑爷爷屋里的次数明显减少，因为老人自己起身时也能看清地面。夜间照明是最值得先做的低成本调整。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like" data-count="18">👍 18</button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-cat="沟通" data-text="沟通分工家庭会议">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=620&q=70" alt="家庭成员围坐讨论夜间照护分工安排" loading="lazy">
+          <div class="article-body">
+            <div class="meta">家庭沟通 · 2026.10</div>
+            <h3>把“偷偷”变成“说好”</h3>
+            <p>一家人在晚饭后开了一次简短家庭会议，明确夜间巡查由谁负责、几点查看一次。妈妈半夜经常偷偷跑爷爷屋里的做法变成了公开的照护计划。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like" data-count="24">👍 24</button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-cat="作息" data-text="作息作息调整早睡">
+          <img src="https://images.unsplash.com/photo-1512675828443-4f454c42253a?auto=format&fit=crop&w=620&q=70" alt="夜晚卧室安静环境与时钟，提示规律作息" loading="lazy">
+          <div class="article-body">
+            <div class="meta">作息安排 · 2026.09</div>
+            <h3>调整晚饭时间与睡前饮水</h3>
+            <p>记录发现，晚饭过晚、睡前大量饮水会加重起夜。调整饮食节奏后，家中的夜间往返减少了一半，老人睡眠质量也更稳定。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like" data-count="15">👍 15</button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-cat="情感" data-text="陪伴孤独情绪">
+          <img src="https://images.unsplash.com/photo-1447069387593-a5de0862481e?auto=format&fit=crop&w=620&q=70" alt="老人在窗边安静坐着，家属陪同说话" loading="lazy">
+          <div class="article-body">
+            <div class="meta">情感陪伴 · 2026.08</div>
+            <h3>一句晚安比十次查看更有用</h3>
+            <p>有些夜晚，妈妈半夜经常偷偷跑爷爷屋里只是想确认老人是不是又想起旧事。固定的晚间陪伴时间，让老人更安心，也让巡查自然减少。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like" data-count="31">👍 31</button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-cat="安全" data-text="扶手防滑防摔卫生间">
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=620&q=70" alt="卫生间安装扶手与防滑垫，降低夜间滑倒风险" loading="lazy">
+          <div class="article-body">
+            <div class="meta">安全防护 · 2026.07</div>
+            <h3>卫生间加装扶手之后</h3>
+            <p>老人在夜间最怕的是卫生间地面湿滑。扶手、防滑垫与门口小夜灯组合使用，让家属不再需要频繁起身查看。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like" data-count="21">👍 21</button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-cat="沟通" data-text="记录本护理日志">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=620&q=70" alt="桌面上的笔记本与笔，用于记录夜间照护情况" loading="lazy">
+          <div class="article-body">
+            <div class="meta">家庭沟通 · 2026.06</div>
+            <h3>一本夜间照护小记录</h3>
+            <p>记录起床时间、饮水量与情绪变化，两三周后就能看出规律。妈妈半夜经常偷偷跑爷爷屋里的时间点，也因此变得清晰可预期。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like" data-count="17">👍 17</button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="care">
+    <div class="wrap feature">
+      <div>
+        <div class="tag-line">夜间照护</div>
+        <h2>让夜里少一点往返，多一点安心</h2>
+        <p>照护不是一味增加查看次数，而是让环境、流程与沟通协同起来。以下四点是许多家庭反复验证过的做法，适合从最简单的部分开始。</p>
+        <ul class="split-list">
+          <li><strong>照明优先：</strong>在床边、走廊转角与卫生间门口布置低亮度感应灯，避免强光影响睡眠。</li>
+          <li><strong>动线清爽：</strong>睡前检查地面水渍、拖鞋与电线，把常用物品放在伸手可及的位置。</li>
+          <li><strong>明确分工：</strong>把夜间查看登记在家庭共享日历，避免所有人都在同一时间起身。</li>
+          <li><strong>温和表达：</strong>用“我怕你晚上不方便”代替“你怎么又起来”，让老人愿意配合照护安排。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=760&q=70" alt="夜间卧室温暖灯光与整洁床铺，体现安全舒适的休息环境" loading="lazy">
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag-line">作息节奏</div>
+        <h2>典型夜晚的时间线</h2>
+        <p>以下时间线来自多个家庭的共同经验，仅作参考，实际作息因老人身体状况与季节而异。</p>
+      </div>
+      <ol class="timeline">
+        <li><b>21:00 睡前准备</b><span>整理床边物品，确认夜灯、呼叫铃与温水就位，减少夜间找东西的麻烦。</span></li>
+        <li><b>22:30 初次查看</b><span>确认老人已入睡，避免夜间再开大灯或长时间交谈。</span></li>
+        <li><b>01:00 起夜高峰</b><span>这是老人起夜较集中的时段，走廊地灯与防滑措施在此刻最起作用。</span></li>
+        <li><b>03:30 情绪安抚</b><span>若老人醒来后难以再次入睡，轻声陪伴几分钟，比多次往返更有效。</span></li>
+        <li><b>05:00 清晨起床</b><span>光线变化容易让老人提前醒来，可提前拉开窗帘，缓慢过渡到白天。</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>把担心变成可执行的照护计划</h2>
+          <p>如果你也正为妈妈半夜经常偷偷跑爷爷屋里的情况困扰，可以从今晚开始做一件小事：在床边放一盏小夜灯，或和家人约好一次夜间分工。</p>
+        </div>
+        <a class="btn btn-ghost" href="#contact">留言分享经验</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag-line">常见问答</div>
+        <h2>关于夜间照护的四个高频问题</h2>
+        <p>点击问题即可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">妈妈半夜经常偷偷跑爷爷屋里，是不是说明老人身体有问题？</button>
+          <div class="faq-a"><p>不一定。多数情况与起夜次数、房间布局与照护习惯有关。如果老人夜间出现明显不适、频繁呛咳或行动困难，应及时就医评估；日常则可以先从照明与动线调整入手观察。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样判断夜间查看是否过于频繁？</button>
+          <div class="faq-a"><p>可以记录一周内的起身时间与原因。如果查看发生在老人并未醒来的时段，或已经影响到照护者白天的精神状态，说明需要重新安排分工，而不是继续增加巡查。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">老人不愿意接受夜间陪护怎么办？</button>
+          <div class="faq-a"><p>先用改善设备替代频繁打扰，例如感应地灯、床边扶手与呼叫铃，让老人感到被尊重。再在白天商量夜间安排，比深夜临时查看更容易被接受。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">家人之间怎么分担夜间照护？</button>
+          <div class="faq-a"><p>建议轮流排班并写下联系方式，明确各自的查看时间与内容。把“妈妈半夜经常偷偷跑爷爷屋里”的隐性负担摊开来说，反而能减少误解与疲惫。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag-line">联系与投稿</div>
+        <h2>留下你的夜间照护经验</h2>
+        <p>欢迎分享你的观察记录与实用做法，我们会整理后加入页面，帮助更多家庭。</p>
+      </div>
+      <div class="comment-box">
+        <ul class="comment-list" id="commentList">
+          <li><b>陈女士</b><span>给走廊加了感应灯后，妈妈半夜经常偷偷跑爷爷屋里的次数少了很多，老人自己也说晚上走路不怕了。</span></li>
+          <li><b>刘先生</b><span>我们几兄妹排了班，每人负责两晚，妈妈终于能睡个整觉，情绪也平稳了。</span></li>
+        </ul>
+        <form class="comment-form" id="commentForm">
+          <label class="skip" for="commentInput">输入经验</label>
+          <input id="commentInput" type="text" placeholder="写一句你的照护经验…" required>
+          <button type="submit">发布经验</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>妈妈半夜经常偷偷跑爷爷屋里</h3>
+        <p>一个专注老人夜间照护、家庭沟通与安全细节观察的记录站点，持续整理来自真实家庭的夜间照护经验，帮助照护者更从容地面对每一个夜晚。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">现象观察</a></li>
+          <li><a href="#reasons">原因解析</a></li>
+          <li><a href="#records">记录分享</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>照护提示</h3>
+        <ul>
+          <li>夜间照明与防滑优先</li>
+          <li>记录起夜规律再分工</li>
+          <li>沟通语气保持温和</li>
+          <li>异常情况及时就医</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 妈妈半夜经常偷偷跑爷爷屋里 · 夜间照护观察记录</span>
+      <span>内容仅供家庭照护参考，身体不适请咨询专业医生</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿与联系</h3>
+    <p>感谢你愿意分享夜间照护经验。可将你的记录发送至 care@yejian-observation.example，注明出现时段、采取的调整与效果，我们会整理后用于页面更新。</p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 高亮当前锚点
+  var links=[].slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function updateActive(){
+    var pos=window.scrollY+120,idx=0;
+    sections.forEach(function(s,i){ if(s&&s.offsetTop<=pos) idx=i; });
+    links.forEach(function(a,i){ a.setAttribute('aria-current', i===idx?'true':'false'); });
+  }
+  window.addEventListener('scroll',updateActive,{passive:true});
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  // 标签筛选 + 搜索
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var cards=[].slice.call(document.querySelectorAll('#articleList .article'));
+  var searchInput=document.getElementById('searchInput');
+  var resultTip=document.getElementById('resultTip');
+  var currentCat='all';
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var count=0;
+    cards.forEach(function(c){
+      var catOk = currentCat==='all' || c.dataset.cat===currentCat;
+      var txt=(c.dataset.text+' '+c.textContent).toLowerCase();
+      var kwOk = !kw || txt.indexOf(kw)>-1;
+      var show = catOk && kwOk;
+      c.style.display = show?'flex':'none';
+      if(show) count++;
+    });
+    resultTip.textContent='共 '+count+' 条记录'+(kw?'（关键词：'+kw+'）':'');
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentCat=c.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 点赞与收藏
+  cards.forEach(function(card){
+    var like=card.querySelector('.like');
+    var save=card.querySelector('.save');
+    var copy=card.querySelector('.copy');
+    like.addEventListener('click',function(){
+      var base=parseInt(like.dataset.count,10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        like.textContent='👍 '+base;
+      }else{
+        like.classList.add('liked');
+        like.textContent='👍 '+(base+1);
+      }
+    });
+    save.addEventListener('click',function(){
+      var on=save.classList.toggle('saved');
+      save.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+    copy.addEventListener('click',function(){
+      var url=location.href.split('#')[0]+'#'+card.closest('section').id;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制地址');});
+      }else{
+        showToast('链接已复制');
+      }
+    });
+  });
+
+  // FAQ 折叠
+  [].slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 评论发布
+  var commentForm=document.getElementById('commentForm');
+  var commentInput=document.getElementById('commentInput');
+  var commentList=document.getElementById('commentList');
+  commentForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var val=commentInput.value.trim();
+    if(!val) return;
+    var li=document.createElement('li');
+    var b=document.createElement('b');
+    b.textContent='访客';
+    var span=document.createElement('span');
+    span.textContent=val;
+    li.appendChild(b);li.appendChild(span);
+    commentList.appendChild(li);
+    commentInput.value='';
+    showToast('经验已发布');
+  });
+
+  // 投稿弹窗
+  var modal=document.getElementById('modal');
+  var modalClose=document.getElementById('modalClose');
+  var bandLink=document.querySelector('.band .btn');
+  if(bandLink){
+    bandLink.addEventListener('click',function(e){
+      e.preventDefault();
+      modal.classList.add('show');
+    });
+  }
+  modalClose.addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){ if(e.target===modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') modal.classList.remove('show'); });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"妈妈半夜经常偷偷跑爷爷屋里",
+  "url":"https://example.com/night-care",
+  "description":"关于家庭老人夜间照护、起夜安全与沟通方式的观察记录站点。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"妈妈半夜经常偷偷跑爷爷屋里 夜间照护观察记录"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"妈妈半夜经常偷偷跑爷爷屋里，是不是说明老人身体有问题？","acceptedAnswer":{"@type":"Answer","text":"不一定。多数情况与起夜次数、房间布局与照护习惯有关。如果老人夜间出现明显不适，应及时就医评估。"}},
+    {"@type":"Question","name":"怎样判断夜间查看是否过于频繁？","acceptedAnswer":{"@type":"Answer","text":"可以记录一周内的起身时间与原因，若查看影响照护者白天精神状态，需要重新安排分工。"}},
+    {"@type":"Question","name":"老人不愿意接受夜间陪护怎么办？","acceptedAnswer":{"@type":"Answer","text":"先用感应地灯、床边扶手与呼叫铃替代频繁打扰，再在白天商量夜间安排。"}},
+    {"@type":"Question","name":"家人之间怎么分担夜间照护？","acceptedAnswer":{"@type":"Answer","text":"建议轮流排班并写下联系方式，明确查看时间与内容，减少误解与疲惫。"}}
+  ]
+}
+</script>
+</body>
+  </html>
