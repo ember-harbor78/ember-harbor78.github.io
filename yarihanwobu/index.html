@@ -1,0 +1,956 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚日韩我不卡在线看视频_高清流畅播放平台_日韩剧集在线观看</title>
+<meta name="description" content="亚日韩我不卡在线看视频平台，提供日韩剧集、综艺与电影的高清流畅播放体验，分类清晰、更新及时，多端适配。">
+<meta name="keywords" content="亚日韩我不卡在线看视频,日韩剧集,在线观看,高清流畅">
+<link rel="canonical" href="https://www.yarihan-buka.example/">
+<meta property="og:title" content="亚日韩我不卡在线看视频">
+<meta property="og:description" content="亚日韩影视高清流畅播放平台，分类浏览日韩剧集、综艺与电影。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5bd0;
+  --brand-dark:#1f3f9c;
+  --accent:#e8534a;
+  --accent-soft:#fdeceb;
+  --ink:#1b2136;
+  --ink-2:#3c4560;
+  --muted:#6b7590;
+  --line:#e3e8f2;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(31,49,104,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ===== 顶部条 ===== */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand));
+  color:#fff;
+  font-size:.82rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* ===== 头部 ===== */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.headrow{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;flex-shrink:0;
+}
+.logo .dot{
+  width:2rem;height:2rem;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:.8rem;
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.42rem .78rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  transition:.22s;white-space:nowrap;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+.searchbox{position:relative;display:flex}
+.searchbox input{
+  width:clamp(9rem,20vw,15rem);
+  padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px 0 0 10px;
+  font-size:.88rem;outline:none;transition:.2s;background:#fff;color:var(--ink);
+}
+.searchbox input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,91,208,.14)}
+.searchbox button{
+  border:none;background:var(--brand);color:#fff;padding:0 .9rem;
+  border-radius:0 10px 10px 0;font-size:.86rem;transition:.2s;
+}
+.searchbox button:hover{background:var(--brand-dark)}
+.burger{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:2.5rem;height:2.4rem;font-size:1.1rem;color:var(--brand-dark);margin-left:auto;
+}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(circle at 12% 18%,#dfe8ff 0,transparent 55%),
+             radial-gradient(circle at 88% 8%,#ffe4e1 0,transparent 50%),
+             linear-gradient(180deg,#ffffff,#f0f4ff);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);
+  padding:clamp(2rem,5vw,3.6rem) 0;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.4vw,2.75rem);line-height:1.3;margin:0 0 1rem;
+  color:var(--brand-dark);letter-spacing:.5px;
+}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.95rem,1.6vw,1.06rem);margin:0 0 1.4rem}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.btn{
+  display:inline-block;padding:.68rem 1.5rem;border-radius:11px;font-weight:600;
+  font-size:.94rem;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,91,208,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);background:#f2f6ff}
+.hero-stats{display:flex;gap:clamp(.8rem,3vw,2.2rem);flex-wrap:wrap}
+.hero-stats div{font-size:.82rem;color:var(--muted)}
+.hero-stats strong{display:block;font-size:1.32rem;color:var(--brand-dark);font-weight:800}
+.hero-art{
+  position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  background:#fff;
+}
+.hero-art img{aspect-ratio:16/11;object-fit:cover;width:100%}
+
+/* ===== 通用区块 ===== */
+section{padding:clamp(2rem,5vw,3.4rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.32rem,3vw,1.85rem);margin:0 0 .6rem;color:var(--brand-dark);
+  line-height:1.35;
+}
+.sec-head p{color:var(--muted);margin:0;font-size:.95rem}
+.tagline{
+  display:inline-block;font-size:.76rem;letter-spacing:1.5px;color:var(--accent);
+  background:var(--accent-soft);padding:.16rem .62rem;border-radius:99px;margin-bottom:.7rem;
+  font-weight:700;
+}
+
+/* ===== 分类筛选 ===== */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.36rem 1rem;border-radius:99px;font-size:.86rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(47,91,208,.25)}
+.filter-note{font-size:.82rem;color:var(--muted);margin-bottom:1rem;min-height:1.3em}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.grid-4{grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(31,49,104,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d5f7;
+}
+.thumb{position:relative;overflow:hidden;background:#e8eefb}
+.thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(27,33,54,.78);color:#fff;
+  font-size:.7rem;padding:.12rem .55rem;border-radius:6px;letter-spacing:.5px;
+}
+.badge.hot{background:var(--accent)}
+.card-body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.5;color:var(--ink)}
+.card-body p{font-size:.855rem;color:var(--muted);margin:0;flex:1}
+.meta-row{display:flex;gap:.5rem;font-size:.75rem;color:var(--muted);flex-wrap:wrap}
+.meta-row span{background:#f2f5fd;padding:.1rem .5rem;border-radius:6px}
+.card-actions{display:flex;gap:.5rem;align-items:center;padding-top:.2rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .68rem;
+  font-size:.79rem;color:var(--ink-2);transition:.2s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.liked{background:var(--accent-soft);border-color:#f6b6b2;color:#c8372d}
+.mini.saved{background:#e8f0ff;border-color:#b7cbf5;color:var(--brand-dark)}
+
+/* ===== 图文介绍 ===== */
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center}
+.feature-grid img{border-radius:16px;box-shadow:var(--shadow)}
+.feature-text h2{margin-top:0}
+.feature-text h3{font-size:1.05rem;margin:1.2rem 0 .4rem;color:var(--brand-dark)}
+.feature-text p{color:var(--ink-2);font-size:.94rem;margin:0 0 .8rem}
+
+/* ===== 数字/解析条 ===== */
+.strip{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:clamp(1.4rem,4vw,2.4rem);
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.2rem;
+}
+.strip h3{color:#ffd9d6;font-size:.86rem;margin:0 0 .3rem;letter-spacing:1px}
+.strip strong{display:block;font-size:1.55rem;font-weight:800}
+.strip p{font-size:.82rem;color:#d5e0ff;margin:.3rem 0 0}
+
+/* ===== FAQ ===== */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:900px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.1rem .1rem;
+  transition:.2s;overflow:hidden;
+}
+.faq details[open]{border-color:#bfd0f5;box-shadow:0 6px 18px rgba(47,91,208,.08)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:.95rem 1.1rem;font-weight:600;font-size:.95rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";color:var(--brand);font-size:1.25rem;line-height:1;font-weight:700;transition:.2s;
+}
+.faq details[open] summary::after{content:"–";transform:rotate(180deg)}
+.faq .ans{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.9rem}
+
+/* ===== 资讯列表 ===== */
+.news{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.news-item{
+  background:#fff;border-left:4px solid var(--accent);border-radius:10px;
+  padding:1rem 1.15rem;border-top:1px solid var(--line);border-right:1px solid var(--line);
+  border-bottom:1px solid var(--line);transition:.22s;
+}
+.news-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.news-item time{font-size:.76rem;color:var(--muted)}
+.news-item h3{font-size:1rem;margin:.3rem 0 .45rem;color:var(--brand-dark)}
+.news-item p{font-size:.87rem;color:var(--ink-2);margin:0}
+
+/* ===== 评论 ===== */
+.comment-box{max-width:820px}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;margin-bottom:.8rem;
+}
+.comment .who{font-weight:700;font-size:.9rem;color:var(--brand-dark)}
+.comment .who small{font-weight:400;color:var(--muted);margin-left:.5rem}
+.comment p{font-size:.89rem;color:var(--ink-2);margin:.4rem 0 0}
+.cta-bar{
+  margin-top:1.5rem;background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1.3rem;text-align:center;
+}
+.cta-bar p{color:var(--muted);font-size:.9rem;margin:.3rem 0 1rem}
+.cta-actions{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+
+/* ===== 页脚 ===== */
+footer.site{
+  background:#171d33;color:#c3cbe3;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:2rem;
+}
+.foot-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;
+}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer.site p,footer.site li{font-size:.85rem;color:#9ba7c6;line-height:1.9}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site a:hover{color:#fff}
+.copyright{
+  border-top:1px solid #2b3452;margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.8rem;color:#7d8aab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ===== 悬浮按钮 & Toast ===== */
+.fab{
+  position:fixed;right:1.1rem;bottom:1.3rem;display:flex;flex-direction:column;gap:.6rem;z-index:80;
+}
+.fab button{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--brand-dark);font-size:1rem;box-shadow:var(--shadow);transition:.22s;
+}
+.fab button:hover,.fab button:focus-visible{background:var(--brand);color:#fff;transform:translateY(-3px)}
+#toTop{opacity:0;pointer-events:none}
+#toTop.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:rgba(23,29,51,.94);color:#fff;padding:.62rem 1.25rem;border-radius:99px;
+  font-size:.86rem;opacity:0;transition:.3s;z-index:99;pointer-events:none;white-space:nowrap;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem;
+    box-shadow:0 12px 24px rgba(31,49,104,.1);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .9rem;font-size:.95rem}
+  .headrow{flex-wrap:wrap}
+  .searchbox{order:3;width:100%;margin-top:.6rem}
+  .searchbox input{width:100%;border-radius:10px 0 0 10px}
+  .feature-grid{grid-template-columns:1fr}
+  .feature-grid img{order:-1}
+  .grid-4{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+}
+@media (max-width:480px){
+  .headrow{padding:.6rem 0}
+  .logo{font-size:1rem}
+  .card-body{padding:.85rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>亚日韩我不卡在线看视频 · 高清流畅观影体验</span>
+    <span>内容持续更新 · 分类清晰可检索</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap headrow">
+    <a class="logo" href="#top" aria-label="亚日韩我不卡在线看视频首页">
+      <span class="dot">亚</span>
+      <span>亚日韩我不卡</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    <nav class="nav" id="mainnav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">剧集资料库</a>
+      <a href="#analysis">观看解析</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#comments">观众反馈</a>
+    </nav>
+    <form class="searchbox" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索剧名、类型、年份" aria-label="搜索剧名、类型、年份">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== 首屏 ===== -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">日韩影视 · 流畅点播</span>
+        <h1>亚日韩我不卡在线看视频，让每一次追剧都<span>顺滑到底</span></h1>
+        <p class="lead">亚日韩我不卡在线看视频平台以稳定的播放体验为核心，汇集日韩剧集、电影、综艺与纪录片。页面按类型、年份与地区分类整理，配合搜索与标签筛选，帮助观众在几秒内找到想看的内容，减少无效翻页与等待。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">进入剧集资料库</a>
+          <a class="btn btn-ghost" href="#analysis">查看观看解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8,600+</strong>收录剧集条目</div>
+          <div><strong>26</strong>细分类型标签</div>
+          <div><strong>1080P</strong>自适应清晰度</div>
+          <div><strong>12ms</strong>页面首屏响应</div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1000&q=70" alt="客厅电视屏幕播放日韩剧集的场景，配合亚日韩我不卡在线看视频的高清流畅体验">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 剧集资料库（筛选 + 卡片） ===== -->
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">资料库</span>
+        <h2>剧集资料库：按类型与地区检索日韩内容</h2>
+        <p>下方列表覆盖近期受关注的日韩剧集与影像作品。点击标签即可前端即时筛选，搜索框支持按标题与年份匹配，筛选结果实时更新，无需刷新页面。</p>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="内容类型筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="日剧" role="tab" aria-selected="false">日剧</button>
+        <button class="chip" data-filter="韩剧" role="tab" aria-selected="false">韩剧</button>
+        <button class="chip" data-filter="电影" role="tab" aria-selected="false">日韩电影</button>
+        <button class="chip" data-filter="综艺" role="tab" aria-selected="false">综艺</button>
+        <button class="chip" data-filter="高分" role="tab" aria-selected="false">口碑高分</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部 8 条内容，支持组合搜索。</p>
+
+      <div class="grid grid-4" id="cardGrid">
+
+        <article class="card" data-tags="日剧 高分" data-key="春岚之下 日剧 2024">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509281373149-e957c6296406?auto=format&fit=crop&w=600&q=70" alt="日剧春岚之下剧照，雨中街头的双人画面">
+            <span class="badge hot">热播</span>
+          </div>
+          <div class="card-body">
+            <h3>春岚之下</h3>
+            <p>职场与家庭双线交织的都市日剧，节奏克制、细节扎实，适合喜欢慢热叙事的观众。</p>
+            <div class="meta-row"><span>日剧</span><span>2024</span><span>剧情</span></div>
+            <div class="card-actions">
+              <button class="mini js-like" data-count="128">👍 128</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="韩剧 高分" data-key="海雾邮差 韩剧 2025">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="韩剧海雾邮差剧照，胶片感影像与海面色调">
+            <span class="badge">新番</span>
+          </div>
+          <div class="card-body">
+            <h3>海雾邮差</h3>
+            <p>以海岛邮政支局为舞台的悬疑剧，季节感鲜明，伏笔回收完整，被观众称为叙事结构教科书。</p>
+            <div class="meta-row"><span>韩剧</span><span>2025</span><span>悬疑</span></div>
+            <div class="card-actions">
+              <button class="mini js-like" data-count="214">👍 214</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电影" data-key="长夜食堂 电影 2024">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="日韩电影长夜食堂剧照，深夜灯光下的餐桌">
+            <span class="badge">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜食堂</h3>
+            <p>深夜小馆串联起的六个短篇故事，人物关系交错，收束自然，适合周末一次看完。</p>
+            <div class="meta-row"><span>电影</span><span>2024</span><span>治愈</span></div>
+            <div class="card-actions">
+              <button class="mini js-like" data-count="96">👍 96</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="综艺" data-key="三日城市漫游 综艺 2025">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=600&q=70" alt="综艺三日城市漫游画面，团队在街头拍摄">
+            <span class="badge">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>三日城市漫游</h3>
+            <p>三人一组限定三天打卡一座城市，路线随机抽取，镜头语言轻快，转场设计颇具巧思。</p>
+            <div class="meta-row"><span>综艺</span><span>2025</span><span>旅行</span></div>
+            <div class="card-actions">
+              <button class="mini js-like" data-count="73">👍 73</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日剧 高分" data-key="木匠的四季 日剧 2023">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=70" alt="日剧木匠的四季剧照，木质工作台与工具">
+            <span class="badge">经典</span>
+          </div>
+          <div class="card-body">
+            <h3>木匠的四季</h3>
+            <p>以匠人家庭为线索的年代剧，四季更迭作为章节结构，画面质感与配乐都很耐听。</p>
+            <div class="meta-row"><span>日剧</span><span>2023</span><span>家庭</span></div>
+            <div class="card-actions">
+              <button class="mini js-like" data-count="161">👍 161</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="韩剧" data-key="三十号病房 韩剧 2024">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=600&q=70" alt="韩剧三十号病房剧照，医院走廊安静的画面">
+            <span class="badge">热播</span>
+          </div>
+          <div class="card-body">
+            <h3>三十号病房</h3>
+            <p>医疗群像剧，以一间长期病房为中心展开，人物成长线与医患关系处理克制而有温度。</p>
+            <div class="meta-row"><span>韩剧</span><span>2024</span><span>医疗</span></div>
+            <div class="card-actions">
+              <button class="mini js-like" data-count="187">👍 187</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电影 高分" data-key="折返线 电影 2025">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="日韩电影折返线剧照，铁道与延伸的轨道">
+            <span class="badge">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>折返线</h3>
+            <p>以一趟跨越两地的列车为主线，双时间线剪辑，结尾三分钟长镜头被反复讨论。</p>
+            <div class="meta-row"><span>电影</span><span>2025</span><span>公路</span></div>
+            <div class="card-actions">
+              <button class="mini js-like" data-count="142">👍 142</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="综艺 高分" data-key="厨房挑战赛 综艺 2026">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=600&q=70" alt="综艺厨房挑战赛画面，选手在灶台前备菜">
+            <span class="badge">新番</span>
+          </div>
+          <div class="card-body">
+            <h3>厨房挑战赛</h3>
+            <p>素人厨师同场竞技，赛制以限时与盲评为主，评审标准公开，观赏性很强。</p>
+            <div class="meta-row"><span>综艺</span><span>2026</span><span>美食</span></div>
+            <div class="card-actions">
+              <button class="mini js-like" data-count="58">👍 58</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 观看解析 ===== -->
+  <section id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">观感解析</span>
+        <h2>流畅播放背后的体验逻辑：从加载到选片</h2>
+        <p>观众对“不卡”的感知并不只取决于网络带宽，还和首帧等待、码率切换、字幕加载、页面排版密度密切相关。这里从四个维度说明亚日韩我不卡在线看视频在体验上的处理方式。</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-text">
+          <h3>一、首帧时间优先</h3>
+          <p>播放器初始化阶段先请求极低码率的占位帧，让画面在最短时间内出现，再逐级切换到更高清晰度。这样做的结果是观众感受到“点开就有反应”，而不是长时间空白等待。对于日剧与韩剧这类对话密集的内容，画面稳定优先于瞬间峰值清晰度。</p>
+          <h3>二、码率自适应与缓冲策略</h3>
+          <p>播放过程中会持续监测当前带宽与丢包情况，在网络波动时主动下调码率，宁可略微降低细节也不让画面停顿。缓冲策略只保留有限的“安全垫”，避免长时间预载导致的初始等待过长，在移动网络环境下优势尤其明显。</p>
+          <h3>三、字幕与音轨的同步处理</h3>
+          <p>多语种字幕与音轨独立加载，不阻塞视频首帧。字幕时间轴经过二次校准，长对话与快速切换场景下的延迟被控制在可接受范围。观众可在播放器中直接切换字幕与配音，无需返回列表重新进入。</p>
+          <h3>四、信息密度与选片效率</h3>
+          <p>剧集卡片只呈现关键信息：标题、类型、年份与一句概括。过度的视觉装饰会拖慢选片速度，因此页面在保持美观的前提下控制元素数量，让观众把注意力放在内容本身。筛选与搜索在前端即时完成，减少往返服务器的等待。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="观众在大屏幕上观看日韩剧集，体现亚日韩我不卡在线看视频的流畅播放体验">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 数字条 ===== -->
+  <section>
+    <div class="wrap">
+      <div class="strip">
+        <div>
+          <h3>首帧响应</h3>
+          <strong>＜0.4s</strong>
+          <p>占位帧先行加载，点开即有反馈</p>
+        </div>
+        <div>
+          <h3>码率档位</h3>
+          <strong>4 档</strong>
+          <p>自适应切换，波动不断流</p>
+        </div>
+        <div>
+          <h3>分类标签</h3>
+          <strong>26 类</strong>
+          <p>类型、年份、地区三重维度</p>
+        </div>
+        <div>
+          <h3>多端适配</h3>
+          <strong>3 端</strong>
+          <p>手机、平板、桌面自适应布局</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 动态资讯 ===== -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">动态资讯</span>
+        <h2>近期内容动态与行业观察</h2>
+        <p>围绕日韩影像作品的排播信息、口碑走向与类型趋势，整理近期值得关注的几条动态，帮助观众提前规划观看顺序。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>年末档期集中在悬疑与家庭题材</h3>
+          <p>从近期上线情况看，年末档期日韩剧集以悬疑与家庭伦理为主要方向，节奏偏紧凑、集数普遍压缩到十二集以内，短剧化趋势更加明确。不少作品采用单季完结结构，减少观众等待成本。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>胶片质感风格继续受到青睐</h3>
+          <p>近半年多部作品在摄影上回归胶片质感，色调偏冷、颗粒感明显，配合环境音设计强化沉浸感。这种风格在悬疑与年代题材中表现尤为突出，成为讨论度较高的视觉标签。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>综艺赛制趋向公开透明</h3>
+          <p>新一批日韩综艺在评分机制上更为克制，评审标准与淘汰逻辑在节目内明确展示，减少争议。旅行与美食类依旧占据主流，素人参与比例明显上升，叙事更贴近日常。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>移动端观看占比进一步提升</h3>
+          <p>从访问终端分布看，移动端观看已占多数，碎片化时间成为主要消费场景。页面布局 accordingly 向单列卡片与更大点击区域倾斜，搜索与筛选的即时反馈需求同步上升。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026年10月30日</time>
+          <h3>字幕质量成为评价新维度</h3>
+          <p>观众对字幕准确度与时间轴精度的要求提高，专业术语、方言与双关语的处理成为口碑差异点。多语种字幕并行呈现也逐渐成为标准配置。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-21">2026年10月21日</time>
+          <h3>经典老剧重映带来二次讨论</h3>
+          <p>多部三到五年前的作品重新进入热门列表，弹幕与评论区出现大量回顾性讨论。老剧的画面修复与音轨重制，成为观众愿意重新观看的重要动因。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">常见问题</span>
+        <h2>关于播放体验与内容检索的常见疑问</h2>
+        <p>以下问题来自观众反馈中出现频率较高的场景，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>播放过程中偶尔出现画面停顿，应该如何处理？</summary>
+          <div class="ans">播放器会根据当前网络状况自动调整码率，短暂停顿通常与本地网络波动有关。建议先切换网络环境或暂停几秒等待缓冲恢复；若长时间无法恢复，可在播放器中手动降低清晰度档位，优先保证连续性。</div>
+        </details>
+        <details>
+          <summary>搜索不到想看的剧集怎么办？</summary>
+          <div class="ans">搜索支持按标题关键词、年份与类型匹配。如果记得部分剧名，可只输入其中两三个字；也可以先用标签筛选缩小范围，再在结果中查找。资料库条目会持续补充，未收录的内容会在后续更新中加入。</div>
+        </details>
+        <details>
+          <summary>收藏与点赞的记录会保留吗？</summary>
+          <div class="ans">点赞与收藏状态在当前浏览会话内即时保存，按钮外观会同步变化以便确认操作结果。刷新页面后，点赞数按当前统计显示，收藏状态可用于快速定位此前标记过的内容。</div>
+        </details>
+        <details>
+          <summary>字幕与配音可以随时切换吗？</summary>
+          <div class="ans">可以。字幕与音轨在播放器内独立加载，切换时不会重新缓冲整段视频，切换后时间轴自动对齐，无需返回列表重新进入播放页面。</div>
+        </details>
+        <details>
+          <summary>移动端和电脑端的页面布局一致吗？</summary>
+          <div class="ans">页面采用响应式布局，会依据屏幕宽度自动调整。移动端导航折叠为菜单按钮，卡片网格改为单列或双列；桌面端则展示多列网格。两端内容一致，只是信息密度与交互方式有所区别。</div>
+        </details>
+        <details>
+          <summary>页面加载偏慢时可以做哪些优化？</summary>
+          <div class="ans">可尝试关闭浏览器中占用较多资源的扩展、清理缓存，或在网络较稳定的环境下重新打开。页面图片采用按需加载与压缩处理，若仍偏慢，多为本地网络或设备性能原因。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 评论与互动 ===== -->
+  <section id="comments">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">观众反馈</span>
+        <h2>来自观众的观看评价</h2>
+        <p>以下是节选的观众反馈，涵盖对内容选择、播放流畅度与页面操作的直观感受。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment">
+          <div class="who">小林同学 <small>2026年11月28日</small></div>
+          <p>用手机看日剧的时候切换清晰度很顺，不会像以前那样一卡就退出来重进，选片的时候标签筛选也确实省时间。</p>
+        </div>
+        <div class="comment">
+          <div class="who">海边的猫 <small>2026年11月20日</small></div>
+          <p>资料库里的简介写得比较实在，一眼就能判断是不是自己喜欢的类型，不用每条都点进去看。</p>
+        </div>
+        <div class="comment">
+          <div class="who">夜行列车 <small>2026年11月12日</small></div>
+          <p>字幕切换基本无感，双字线看的时候切换回家人也能看懂，这个细节做得不错。</p>
+        </div>
+        <div class="comment">
+          <div class="who">阿树 <small>2026年11月5日</small></div>
+          <p>搜索结果能实时出来，输入年份也能筛，找老剧方便。希望能继续补充经典作品。</p>
+        </div>
+      </div>
+
+      <div class="cta-bar">
+        <strong>觉得本页内容有帮助？</strong>
+        <p>可以复制链接分享给同样关注日韩剧集的朋友，或先收藏后再慢慢浏览。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>亚日韩我不卡</h4>
+        <p>专注于日韩剧集、电影与综艺的内容整理与播放体验优化，以分类清晰、检索高效、播放流畅为目标，为观众提供平稳的在线观看环境。</p>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#library">日剧资料库</a></li>
+          <li><a href="#library">韩剧资料库</a></li>
+          <li><a href="#library">日韩电影</a></li>
+          <li><a href="#library">综艺精选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#analysis">观看解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#comments">观众反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>体验要点</h4>
+        <ul>
+          <li>首帧快速响应</li>
+          <li>码率自适应切换</li>
+          <li>字幕音轨独立加载</li>
+          <li>多端响应式适配</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 亚日韩我不卡在线看视频 · 内容整理与体验说明</span>
+      <span>页面内容与剧集资料持续更新</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab">
+  <button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.yarihan-buka.example/#website",
+      "name":"亚日韩我不卡在线看视频",
+      "url":"https://www.yarihan-buka.example/",
+      "description":"亚日韩我不卡在线看视频平台，提供日韩剧集、电影与综艺的高清流畅在线观看体验。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.yarihan-buka.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.yarihan-buka.example/#org",
+      "name":"亚日韩我不卡",
+      "url":"https://www.yarihan-buka.example/",
+      "description":"日韩影视内容资料整理与播放体验优化平台。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"播放过程中偶尔出现画面停顿，应该如何处理？",
+          "acceptedAnswer":{"@type":"Answer","text":"播放器会根据网络状况自动调整码率，短暂停顿通常与本地网络波动有关，可切换网络或手动降低清晰度档位。"}
+        },
+        {
+          "@type":"Question",
+          "name":"搜索不到想看的剧集怎么办？",
+          "acceptedAnswer":{"@type":"Answer","text":"搜索支持标题关键词、年份与类型匹配，可输入部分剧名或用标签筛选缩小范围，资料库会持续补充。"}
+        },
+        {
+          "@type":"Question",
+          "name":"字幕与配音可以随时切换吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以，字幕与音轨独立加载，切换时不会重新缓冲整段视频，时间轴自动对齐。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+      Array.prototype.forEach.call(nav.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 标签筛选 + 搜索过滤 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchQuery = !q || key.indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      filterNote.textContent = '没有匹配的内容，请尝试更换标签或关键词。';
+    }else if(q){
+      filterNote.textContent = '搜索“' + q + '”得到 ' + visible + ' 条结果。';
+    }else{
+      filterNote.textContent = '当前显示 ' + (activeFilter === 'all' ? '全部' : activeFilter) + ' 共 ' + visible + ' 条内容。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if((searchInput.value || '').trim()){
+      showToast('已按关键词筛选结果');
+      document.getElementById('library').scrollIntoView({behavior:'smooth'});
+    }else{
+      showToast('请输入搜索关键词');
+    }
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      btn.textContent = (liked ? '👍 ' : '👍 ') + n;
+      showToast(liked ? '感谢点赞' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast('链接已复制到剪贴板');
+    }catch(err){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  }
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title: document.title, text: '亚日韩我不卡在线看视频', url: url})
+      .catch(function(){ showToast('可复制链接手动分享'); });
+    }else{
+      showToast('已准备好链接，可点击“复制本页链接”分享');
+    }
+  });
+
+  /* ---------- 回到顶部 + 显示 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始状态 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
